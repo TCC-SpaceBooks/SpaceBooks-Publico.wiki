@@ -7,6 +7,7 @@ Em tempos em que todos foram afetados por uma pandemia causada pelo COVID-19, vi
 
 ## Documentação
 [[Diagrama de Classes|Diagrama de Classes]]
+
 [[Diagrama de Sequências|Diagrama de Sequências]]
 
 ## Tecnologias
