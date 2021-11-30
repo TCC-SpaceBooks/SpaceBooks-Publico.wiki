@@ -1,3 +1,3 @@
 # Diagrama de Sequências - SpaceBooks
 
-[[imagens/Diagrama de Classes.png]]
+[[imagens/Diagrama_de_Sequências.jpeg]]
